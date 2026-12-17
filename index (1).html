@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayaan Mogal | Technical &amp; Industrial Recruitment, Rajkot</title>
+<meta name="description" content="Ayaan Mogal is a talent acquisition professional in Rajkot hiring EHS, maintenance, quality, purchase and HR talent for industrial and manufacturing teams.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f4;--card:#fff;--slate:#22333f;--slate2:#2c4150;--steel:#3f6f95;--steel2:#7ea3c0;--mist:#dde5ec;--ink:#1c2a34;--muted:#5d6c79;--line:#d6dde4;--sage:#8fa8a3;
+--f:"Manrope",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--f);-webkit-font-smoothing:antialiased;display:grid;grid-template-columns:340px 1fr;min-height:100vh}
+a{color:inherit}h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.02em;line-height:1.12}
+a:focus-visible,button:focus-visible{outline:3px solid var(--steel2);outline-offset:3px}
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--steel2);transform:scaleX(0);transform-origin:left;z-index:60}
+/* sidebar */
+.side{position:sticky;top:0;height:100vh;background:var(--slate);color:#e7eef3;overflow:hidden;display:flex;flex-direction:column;padding:34px 30px}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;pointer-events:none;animation:drift 18s ease-in-out infinite}
+.b1{width:260px;height:260px;background:#3b5f7a;left:-80px;top:-60px}.b2{width:240px;height:240px;background:#3a5a57;right:-90px;bottom:80px;animation-delay:-6s}.b3{width:180px;height:180px;background:#4a5f86;left:20px;bottom:-60px;animation-delay:-11s}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,24px) scale(1.12)}66%{transform:translate(-22px,34px) scale(.94)}}
+.side>*:not(.blob){position:relative}
+.ph{flex:none;width:132px;height:132px;border-radius:50%;overflow:hidden;border:3px solid rgba(255,255,255,.18);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.side h1{font-size:30px;margin:20px 0 4px;color:#fff}
+.side .role{font-size:14px;color:#b6c6d2;margin:0}.side .loc{font-size:13px;color:#8fa3b2;margin:2px 0 0}
+.side nav{margin:34px 0 0;display:flex;flex-direction:column;gap:2px}
+.side nav a{display:flex;align-items:center;gap:12px;padding:9px 0;text-decoration:none;font-size:14px;font-weight:500;color:#a9bac7;transition:color .2s,padding .2s}
+.side nav a::before{content:"";width:18px;height:1.5px;background:currentColor;opacity:.5;transition:width .25s,opacity .25s,background .25s}
+.side nav a:hover{color:#fff}.side nav a.on{color:#fff}.side nav a.on::before{width:34px;opacity:1;background:var(--steel2)}
+.side .foot{margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;border:1.5px solid var(--steel);background:var(--steel);color:#fff;font:600 14px/1 var(--f);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--slate2);border-color:var(--slate2);transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--steel);border-color:var(--steel)}.btn.line:hover{background:var(--steel);color:#fff;border-color:var(--steel)}
+.side .btn{width:100%;background:#fff;border-color:#fff;color:var(--slate)}.side .btn:hover{background:var(--steel2);border-color:var(--steel2);color:#0f1c25}
+.btn[hidden]{display:none}
+/* main */
+main{padding:0 clamp(24px,5vw,72px) 0;max-width:1000px;width:100%}
+section{padding-top:96px}
+.eyebrow{font:700 12px/1 var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";height:1.5px;width:42px;background:var(--steel2);transform:scaleX(0);transform-origin:left;transition:transform .8s .2s}.in .eyebrow::after,.eyebrow.in::after{transform:scaleX(1)}
+h2{font-size:clamp(30px,4vw,46px);margin:14px 0 14px}
+.sub{color:var(--muted);max-width:38em;margin:0 0 30px}
+.intro{padding-top:80px}
+.intro h2{font-size:clamp(34px,5vw,58px);max-width:15em;line-height:1.08}.intro h2 em{font-style:normal;color:var(--steel)}
+.intro p{font-size:19px;color:var(--muted);max-width:36em;margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:0}
+.chip{padding:6px 14px;border-radius:99px;background:var(--mist);font-size:13px;font-weight:600;color:var(--slate2)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.kpi b{display:block;font-size:34px;line-height:1;font-weight:800;color:var(--slate);letter-spacing:-.03em}.kpi span{font-size:13px;color:var(--muted)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.fbtn{padding:8px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);font:600 13px var(--f);color:var(--muted);cursor:pointer;transition:all .2s}
+.fbtn:hover{border-color:var(--steel2);color:var(--ink)}.fbtn[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s}
+.job:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(34,51,63,.1);border-color:var(--steel2)}
+.job.hide{display:none}.job.show{animation:pop .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.job .fn{font:700 11.5px var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.job h3{font-size:20px;line-height:1.2;margin:8px 0 6px}.job p{margin:0 0 18px;font-size:13.5px;color:var(--muted)}
+.job .rep{display:inline-block;align-self:flex-start;margin:-6px 0 14px;font-size:12px;font-weight:600;color:var(--slate2);background:var(--mist);padding:3px 10px;border-radius:99px}
+.scale{margin-top:auto}
+.dots{display:flex;gap:6px}.dots i{flex:1;height:8px;border-radius:5px;background:var(--mist);transition:background .4s}
+.job.in .dots i.f{background:var(--steel);transition-delay:calc(var(--n)*.09s)}
+.dots i.f.open:last-child{background:linear-gradient(90deg,var(--steel),var(--steel2))}
+.sl{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;color:var(--muted)}.sl b{color:var(--ink);font-weight:700}
+.note{margin:16px 0 0;font-size:13px;color:var(--muted)}
+/* functions */
+.fn-list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.fr{display:grid;grid-template-columns:60px 1.1fr 2fr 56px;gap:16px;align-items:center;padding:18px 22px;border-top:1px solid var(--line);transition:background .25s}
+.fr:first-child{border-top:0}.fr:hover{background:#f6f9fb}
+.fr .k{font-weight:800;color:var(--steel);font-size:15px}.fr h3{font-size:17px}.fr p{margin:0;font-size:14px;color:var(--muted)}
+.fr .c{justify-self:end;font-weight:800;font-size:22px;color:var(--slate)}
+/* process */
+.steps{position:relative;padding-left:44px;margin-top:10px}
+.steps::before{content:"";position:absolute;left:14px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.steps::after{content:"";position:absolute;left:14px;top:8px;bottom:8px;width:2px;background:var(--steel);transform:scaleY(var(--p,0));transform-origin:top}
+.st{position:relative;padding:0 0 26px}.st:last-child{padding-bottom:0}
+.st i{position:absolute;left:-44px;top:0;width:30px;height:30px;border-radius:50%;background:var(--bg);border:2px solid var(--line);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;color:var(--muted);transition:all .4s}
+.st.in i{background:var(--steel);border-color:var(--steel);color:#fff}
+.st h3{font-size:19px;margin-bottom:2px}.st p{margin:0;color:var(--muted);font-size:15px}
+/* about + creds */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.panel h3{font-size:19px;margin-bottom:14px}
+.panel ul{list-style:none;margin:0;padding:0}.panel li{padding:11px 0;border-top:1px solid var(--line)}.panel li:first-child{border-top:0;padding-top:0}
+.panel li b{display:block;font-size:15px}.panel li span{font-size:13.5px;color:var(--muted)}
+/* contact */
+.contact{margin:96px 0 0;background:var(--slate);color:#e7eef3;border-radius:22px;padding:clamp(28px,5vw,56px);position:relative;overflow:hidden}
+.contact .blob{opacity:.35}.contact>*:not(.blob){position:relative}
+.contact h2{color:#fff;font-size:clamp(32px,4.6vw,52px);margin-top:12px}.contact p{color:#b6c6d2;max-width:34em;margin:0 0 26px}
+.contact .eyebrow{color:var(--steel2)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.contact .btn{background:#fff;border-color:#fff;color:var(--slate)}.contact .btn:hover{background:var(--steel2);border-color:var(--steel2);color:#0f1c25}
+.contact .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}.contact .btn.line:hover{background:#fff;color:var(--slate)}
+#status{display:block;min-height:1.5em;margin-top:14px;font-size:14px;color:#b6c6d2}
+footer{padding:36px 0 40px;font-size:13px;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}.reveal.in{opacity:1;transform:none}
+@media (max-width:980px){body{grid-template-columns:1fr;align-content:start;grid-auto-rows:min-content}.side{position:relative;height:auto;padding:28px 24px 30px}
+ .side nav{display:none}.side .foot{margin-top:22px}.ph{width:104px;height:104px}.main{padding:0}
+ .kpis{grid-template-columns:1fr 1fr}.jobs,.grid2{grid-template-columns:1fr}.fr{grid-template-columns:44px 1fr 40px}.fr p{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.dots i.f{background:var(--steel)}.eyebrow::after{transform:none}}
+</style>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+<aside class="side">
+  <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span><span class="blob b3" aria-hidden="true"></span>
+  <div class="ph"><img id="pimg" src="profile.jpg" alt="Portrait of Ayaan Mogal" width="800" height="1000"></div>
+  <h1>Ayaan Mogal</h1>
+  <p class="role">Talent Acquisition &amp; HR</p>
+  <p class="loc">Rajkot, Gujarat, India</p>
+  <nav id="snav" aria-label="Sections">
+    <a href="#top" class="on">Overview</a><a href="#roles">Roles I hire for</a><a href="#functions">Functions</a><a href="#approach">Approach</a><a href="#background">Background</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="foot"><a class="btn" href="https://www.linkedin.com/in/ayaan-mogal-a61604275" target="_blank" rel="noopener">View LinkedIn profile</a></div>
+</aside>
+<main id="top">
+<section class="intro" style="padding-top:80px">
+  <div class="eyebrow in">Technical &amp; industrial recruitment</div>
+  <h2>Finding the engineers, safety and quality people your <em>plant</em> depends on.</h2>
+  <p>I recruit for environment, health and safety, maintenance, quality, purchase and HR roles. Today I work as Human Resources &amp; Admin Executive at Essen Speciality Films Limited, and I share openings with over 20,000 followers on LinkedIn.</p>
+  <div class="chips"><span class="chip">Talent acquisition</span><span class="chip">EHS hiring</span><span class="chip">Maintenance &amp; quality</span><span class="chip">HR consulting</span></div>
+  <div class="kpis">
+    <div class="kpi reveal"><b data-count="20.9" data-dec="1" data-suf="K">0</b><span>LinkedIn followers</span></div>
+    <div class="kpi reveal" style="--d:.08s"><b data-count="500" data-suf="+">0</b><span>Connections</span></div>
+    <div class="kpi reveal" style="--d:.16s"><b data-count="5">0</b><span>Functions hired for</span></div>
+    <div class="kpi reveal" style="--d:.24s"><b data-count="7">0</b><span>Recent role types</span></div>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="eyebrow reveal">Roles I hire for</div>
+  <h2 class="reveal">Recent mandates</h2>
+  <p class="sub reveal">A snapshot of roles from my recent LinkedIn hiring posts. Bars show the experience range asked for.</p>
+  <div class="filters reveal" role="group" aria-label="Filter roles by function">
+    <button class="fbtn" data-f="all" aria-pressed="true" type="button">All</button>
+    <button class="fbtn" data-f="ehs" aria-pressed="false" type="button">EHS</button>
+    <button class="fbtn" data-f="maint" aria-pressed="false" type="button">Maintenance</button>
+    <button class="fbtn" data-f="quality" aria-pressed="false" type="button">Quality</button>
+    <button class="fbtn" data-f="purchase" aria-pressed="false" type="button">Purchase</button>
+    <button class="fbtn" data-f="hr" aria-pressed="false" type="button">HR</button>
+  </div>
+  <div class="jobs" id="jobs">
+    <article class="job reveal" data-c="ehs" data-a="0" data-b="3"><span class="fn">EHS</span><h3>Assistant Supervisor / Supervisor</h3><p>Diploma or ITI</p><div class="scale"></div></article>
+    <article class="job reveal" data-c="ehs" data-a="5" data-b="6" data-open="1"><span class="fn">EHS</span><h3>Sr. Executive / Assistant Manager</h3><p>Diploma or BTech with PDIS</p><span class="rep">Hired for repeatedly</span><div class="scale"></div></article>
+    <article class="job reveal" data-c="maint" data-a="5" data-b="6" data-open="1"><span class="fn">Maintenance · Electrical</span><h3>Engineer / Sr. Engineer</h3><p>Diploma or BTech in Electrical</p><div class="scale"></div></article>
+    <article class="job reveal" data-c="maint" data-a="5" data-b="6" data-open="1"><span class="fn">Maintenance · Mechanical</span><h3>Engineer / Sr. Engineer</h3><p>Mechanical maintenance</p><div class="scale"></div></article>
+    <article class="job reveal" data-c="quality" data-a="0" data-b="2"><span class="fn">Quality</span><h3>Jr. Engineer / Engineer</h3><p>Diploma, BTech or PGDPPT</p><span class="rep">Hired for repeatedly</span><div class="scale"></div></article>
+    <article class="job reveal" data-c="purchase" data-a="3" data-b="6" data-open="1"><span class="fn">Purchase</span><h3>Raw Material Purchase, Plastic</h3><p>Essen Speciality Films Limited</p><div class="scale"></div></article>
+    <article class="job reveal" data-c="hr" data-a="4" data-b="6" data-open="1"><span class="fn">Human resources</span><h3>HR Executive / Sr. Executive</h3><p>Essen Speciality Films Limited</p><div class="scale"></div></article>
+  </div>
+</section>
+
+<section id="functions">
+  <div class="eyebrow reveal">Functions</div>
+  <h2 class="reveal">Five areas, one point of contact</h2>
+  <div class="fn-list reveal">
+    <div class="fr"><span class="k">EHS</span><h3>Safety &amp; environment</h3><p>Supervisors through to assistant managers.</p><span class="c">2</span></div>
+    <div class="fr"><span class="k">MNT</span><h3>Maintenance</h3><p>Electrical and mechanical engineers.</p><span class="c">2</span></div>
+    <div class="fr"><span class="k">QA</span><h3>Quality</h3><p>Junior and mid-level quality engineers.</p><span class="c">1</span></div>
+    <div class="fr"><span class="k">PUR</span><h3>Purchase</h3><p>Raw material buying for plastics.</p><span class="c">1</span></div>
+    <div class="fr"><span class="k">HR</span><h3>People team</h3><p>HR executives and senior executives.</p><span class="c">1</span></div>
+  </div>
+  <p class="note">Numbers show distinct role types in my recent posts.</p>
+</section>
+
+<section id="approach">
+  <div class="eyebrow reveal">Approach</div>
+  <h2 class="reveal">From requisition to joining</h2>
+  <p class="sub reveal">Technical roles need more than a keyword match. The right person has to fit the plant, the shift pattern and the team.</p>
+  <div class="steps" id="steps">
+    <div class="st"><i>1</i><h3>Role brief</h3><p>Qualification, experience, shift and location agreed up front.</p></div>
+    <div class="st"><i>2</i><h3>Sourcing</h3><p>LinkedIn reach and direct outreach to the right candidates.</p></div>
+    <div class="st"><i>3</i><h3>Screening</h3><p>Shortlisting against the brief, so interviews are worth the time.</p></div>
+    <div class="st"><i>4</i><h3>Interview coordination</h3><p>Scheduling and feedback handled for both sides.</p></div>
+    <div class="st"><i>5</i><h3>Offer &amp; joining</h3><p>Support through to day one.</p></div>
+  </div>
+</section>
+
+<section id="background">
+  <div class="eyebrow reveal">Background</div>
+  <h2 class="reveal">Experience &amp; credentials</h2>
+  <div class="grid2">
+    <div class="panel reveal"><h3>Experience</h3><ul>
+      <li><b>Human Resources &amp; Admin Executive</b><span>Essen Speciality Films Limited · Rajkot · Current</span></li>
+      <li><b>Recruitment Consultant</b><span>Full-time · Rajkot, Gujarat</span></li></ul></div>
+    <div class="panel reveal" style="--d:.1s"><h3>Education &amp; certifications</h3><ul>
+      <li><b>Bachelor of Business Administration</b><span>Marwadi University</span></li>
+      <li><b>Bachelor of Laws (in progress)</b><span>Saurashtra University, Rajkot</span></li>
+      <li><b>Maestro Recruiter</b><span>Certification</span></li>
+      <li><b>Project Charter with Microsoft Word</b><span>Coursera</span></li></ul></div>
+  </div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>
+  <div class="eyebrow">Open to new mandates</div>
+  <h2>Have a vacancy to fill?</h2>
+  <p>Share the role, qualification and experience you need, and I'll start sourcing. If you're a candidate, connect and follow my posts for new openings.</p>
+  <div class="row">
+    <a class="btn" href="https://www.linkedin.com/in/ayaan-mogal-a61604275" target="_blank" rel="noopener">Message on LinkedIn</a>
+    <button class="btn line" id="mailBtn" type="button" hidden>Email me</button>
+    <button class="btn line" id="copyBtn" type="button" hidden>Copy email</button>
+  </div>
+  <span id="status" role="status" aria-live="polite"></span>
+</section>
+<footer>© <span id="yr"></span> Ayaan Mogal · Rajkot, Gujarat, India</footer>
+</main>
+<script>
+(function(){"use strict";
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+$("#yr").textContent=new Date().getFullYear();
+/* email: paste the base64 of the address between the quotes to switch the email buttons on */
+var enc="";
+function addr(){try{return atob(enc)}catch(e){return ""}}
+var st=$("#status");
+if(enc){$("#mailBtn").hidden=false;$("#copyBtn").hidden=false;
+ $("#mailBtn").addEventListener("click",function(){window.location.href="mailto:"+addr()+"?subject="+encodeURIComponent("Vacancy for Ayaan Mogal");st.textContent="Opening your email app. If nothing happens, use the copy button."});
+ $("#copyBtn").addEventListener("click",function(){var a=addr();function ok(){st.textContent="Email address copied."}
+  function fb(){var t=document.createElement("textarea");t.value=a;t.style.cssText="position:fixed;opacity:0";document.body.appendChild(t);t.select();var r=false;try{r=document.execCommand("copy")}catch(e){}document.body.removeChild(t);r?ok():st.textContent="Copy failed."}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(a).then(ok,fb)}else fb()})}
+/* experience scales */
+$$(".job").forEach(function(j){var a=+j.dataset.a,b=+j.dataset.b,open=j.dataset.open,h="",k;
+ for(k=1;k<=6;k++){var f=k>a&&k<=b||(a===0&&k<=b&&k>=1);var isF=(k>a)&&(k<=b);h+='<i class="'+(isF?"f":"")+(isF&&open&&k===6?" open":"")+'" style="--n:'+(isF?(k-a):0)+'"></i>'}
+ var lbl=open?(a+"+ years"):(a+"–"+b+" years");
+ j.querySelector(".scale").innerHTML='<div class="dots" aria-hidden="true">'+h+'</div><div class="sl"><span>Experience</span><b>'+lbl+'</b></div>'});
+function count(el){var n=parseFloat(el.dataset.count),d=+el.dataset.dec||0,suf=el.dataset.suf||"";
+ function fmt(v){return v.toFixed(d)+suf}
+ if(reduce){el.textContent=fmt(n);return}
+ var t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=fmt(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var targets=$$(".reveal,.st,[data-count]");
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;
+  if(t.hasAttribute("data-count"))count(t);else t.classList.add("in");io.unobserve(t)})},{threshold:.18});
+ targets.forEach(function(t){io.observe(t)});
+}else{targets.forEach(function(t){t.hasAttribute("data-count")?count(t):t.classList.add("in")})}
+/* filter */
+var jobs=$$(".job"),fb=$$(".fbtn");
+fb.forEach(function(b){b.addEventListener("click",function(){var f=b.dataset.f;
+ fb.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});var n=0;
+ jobs.forEach(function(j){var on=f==="all"||j.dataset.c===f;j.classList.toggle("hide",!on);j.classList.remove("show");
+  if(on){j.classList.add("in");void j.offsetWidth;j.style.setProperty("--d",(n++*.07)+"s");j.classList.add("show")}})})});
+/* scroll: progress, spy, steps line */
+var prog=$("#prog"),links=$$("#snav a"),secs=links.map(function(a){return $(a.getAttribute("href"))}),steps=$("#steps"),tick=false;
+function onScroll(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;prog.style.transform="scaleX("+(h>0?y/h:0)+")";
+ var cur=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+ links.forEach(function(a,i){a.classList.toggle("on",i===cur)});
+ var r=steps.getBoundingClientRect();steps.style.setProperty("--p",Math.max(0,Math.min(1,(innerHeight*.75-r.top)/r.height)));tick=false}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
